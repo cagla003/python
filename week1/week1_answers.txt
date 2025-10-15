@@ -1,0 +1,38 @@
+
+Sayfa 18'deki Soruların Cevapları:
+Hangi keyword ile sınıf tanımlanır?
+Cevap: B. class
+Hangisi ile python kodu yazılamaz?
+Cevap: E. chromepy 
+Nesneye dayalı programlama ile ilgili değildir?
+Cevap: C. Bir sınıftan birden çok nesne türetilemez 
+Python dosya uzantısı hangisidir?
+Cevap: B. .py
+Hangisi ile fonksiyon oluşturulur?
+Cevap: B. def fonksiyon1():
+Bir sınıftan yeni ve eşsiz bir örnek(instance) oluşturmak için hangisi gerekli?
+Cevap: C. constructors (Yapıcı metotlar, genellikle __init__ ile temsil edilir.)
+Sayfa 28'deki Soruların Cevapları:
+Hangisi encapsulation tanımıdır?
+Cevap: C. Bir nesnenin metot ve verilerini diğer nesnelerden saklayarak erişime engelleyerek yanlış kullanımı engel olmaktır.
+Yandaki koda ile ilgili bilgilerden hangisi doğrudur?
+Verilen kod parçası:
+Python
+class A():
+    def __init__(self,a):
+        print("a sınıfı oluşturuldu")
+    def ilk(self):
+        print(" ilk isimli
+Cevap: B. B sınıfı A'dan miras alır. (B sınıfı, class B(A): ifadesiyle A sınıfından türetilmiştir.)
+Hangisi soyut sınıf (abstract class) tanımıdır?
+Cevap: B. OOP de nesnesi olmayan sınıflara verilen isimdir. (Daha doğru bir ifadeyle, doğrudan örneği oluşturulamayan ve alt sınıfların belirli metotları uygulamasını zorunlu kılan sınıflardır.)
+Aşağıdaki kodun çıktıları nedir?
+Verilen kod parçası:
+Python
+class Animal():
+    def sesVer(self):
+        print("ses çıkarırlar")
+
+class kedi(Animal):
+Çıktılar:
+ses çıkarırlar bu cevapların yazdığı bir txt  dosyası oluştur
