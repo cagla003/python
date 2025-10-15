@@ -1,0 +1,15 @@
+Cevaplar
+1)Hangisi ile fonksiyon oluşturulur?
+c)def fonksiyon
+
+2)Tür dönüşümü için doğru seçenek?
+int(...)
+
+3)Karar yapılarında kullanılanlardan olmayan hangisi?
+def
+
+Encapsulation (Kapsülleme / Kılıflama / Sarmalama):
+Bir sınıftaki verileri (özellikleri) dışarıdan doğrudan erişime kapatarak, bu verilere sadece özel metotlar (getter ve setter) aracılığıyla erişilmesini sağlayan koruma yöntemidir.
+Inheritance (Kalıtım / Miras):
+Bir sınıfın (alt sınıfın), başka bir sınıfın (üst sınıfın) özelliklerini ve metotlarını devralarak kullanabilmesini sağlayan nesne tabanlı programlama ilkesidir.
+
